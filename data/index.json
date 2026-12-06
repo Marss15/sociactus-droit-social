@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-05T17:03:15.005Z",
-  "latestDate": "2026-12-05",
+  "generatedAt": "2026-12-06T16:58:44.093Z",
+  "latestDate": "2026-12-06",
   "days": [
+    {
+      "date": "2026-12-06",
+      "file": "data/2026-12-06.json",
+      "total": 0,
+      "regles": 0,
+      "jurisprudence": 0,
+      "projets": 0,
+      "presse": 0,
+      "priorite1": 0,
+      "priorite2": 0,
+      "priorite3": 0
+    },
     {
       "date": "2026-12-05",
       "file": "data/2026-12-05.json",
@@ -1069,18 +1081,6 @@
       "priorite1": 0,
       "priorite2": 19,
       "priorite3": 0
-    },
-    {
-      "date": "2026-09-05",
-      "file": "data/2026-09-05.json",
-      "total": 25,
-      "regles": 24,
-      "jurisprudence": 0,
-      "projets": 0,
-      "presse": 1,
-      "priorite1": 0,
-      "priorite2": 18,
-      "priorite3": 7
     }
   ]
 }
