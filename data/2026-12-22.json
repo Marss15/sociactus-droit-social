@@ -1,0 +1,172 @@
+{
+  "generatedAt": "2026-12-22T15:46:06.507Z",
+  "date": "2026-12-22",
+  "stats": {
+    "total": 2,
+    "regles": 2,
+    "jurisprudence": 0,
+    "projets": 0,
+    "actualites": 0,
+    "presse": 0,
+    "priorite1": 2,
+    "priorite2": 0,
+    "priorite3": 0
+  },
+  "sources": [
+    {
+      "name": "Vie-publique - lois",
+      "status": "flux RSS ouvert",
+      "url": "https://www.vie-publique.fr/lois-feeds.xml"
+    },
+    {
+      "name": "Éditions Tissot - droit du travail",
+      "status": "flux Atom presse spécialisée",
+      "url": "https://www.editions-tissot.fr/actualite/feeds/droit-du-travail/last_news.atom"
+    },
+    {
+      "name": "Le Monde - économie",
+      "status": "flux RSS presse",
+      "url": "https://www.lemonde.fr/economie/rss_full.xml"
+    },
+    {
+      "name": "Le Parisien - économie",
+      "status": "flux RSS presse",
+      "url": "https://feeds.leparisien.fr/leparisien/rss/economie"
+    },
+    {
+      "name": "Le Figaro - économie",
+      "status": "flux RSS presse",
+      "url": "https://www.lefigaro.fr/rss/figaro_economie.xml"
+    },
+    {
+      "name": "Le Figaro - social",
+      "status": "flux RSS presse",
+      "url": "https://www.lefigaro.fr/rss/figaro_social.xml"
+    },
+    {
+      "name": "franceinfo - emploi",
+      "status": "flux RSS presse",
+      "url": "https://www.francetvinfo.fr/economie/emploi.rss"
+    },
+    {
+      "name": "DILA JORFSIMPLE",
+      "status": "archive ouverte sans clé",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/"
+    },
+    {
+      "name": "Code du travail numérique - actualités",
+      "status": "actualités officielles",
+      "url": "https://code.travail.gouv.fr/actualite"
+    }
+  ],
+  "research": {
+    "mcp": "data.gouv.fr fournit un serveur MCP officiel pour explorer datasets et API, mais le site utilise les flux et archives HTTP pour rester statique et gratuit.",
+    "optionalApis": [
+      "API Légifrance via PISTE : gratuite après inscription, utile pour recherche fine dans JORF/LEGI/KALI.",
+      "API Judilibre via PISTE : gratuite après inscription, utile pour recherche plein texte dans les décisions de justice."
+    ],
+    "dailyMode": {
+      "strict": true,
+      "date": "2026-12-22",
+      "collected": 4,
+      "rejectedByDate": 2
+    },
+    "errors": []
+  },
+  "entries": [
+    {
+      "id": "bb892755660c2d65",
+      "date": "2026-12-22",
+      "firstSeenDate": "2026-12-22",
+      "sourceName": "DILA JORFSIMPLE",
+      "sourceType": "archive",
+      "category": "regle",
+      "title": "Décret n° 2026-1214 du 21 décembre 2026 portant simplification et suppression de diverses formalités prévues par le code du travail",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108",
+      "publishedAt": "2026-12-22",
+      "summary": "Publics concernés : employeurs et groupements d'employeurs, entreprises de portage salarial, salariés. Objet : les articles 1 et 2 du décret modifient les conditions de délivrance du document relatif aux droits du salarié à l'assurance chômage.",
+      "application": {
+        "date": null,
+        "label": "Publié le 22 décembre 2026. Date d'entrée en vigueur à vérifier dans le texte.",
+        "basis": "Publication au Journal officiel."
+      },
+      "watch": "Vérifier le champ d'application, les textes modifiés et les mesures transitoires avant mise en place.",
+      "themes": [
+        "Contrat",
+        "Formation",
+        "Emploi",
+        "Sécurité sociale",
+        "Conventions collectives"
+      ],
+      "impact": "high",
+      "priority": 68,
+      "priorityRank": "p1",
+      "priorityLabel": "Priorité 1",
+      "priorityReason": "Texte applicable ou changement normatif à traiter en premier. Preuve juridique : Preuve juridique primaire : décision de la chambre sociale de la Cour de cassation.",
+      "legalRelevance": {
+        "included": true,
+        "score": 10,
+        "level": "primary",
+        "reasons": [
+          "Preuve juridique primaire : décision de la chambre sociale de la Cour de cassation."
+        ],
+        "excludedBy": null,
+        "version": "legal-relevance-v2"
+      },
+      "extra": {
+        "id": "JORFTEXT000055309108",
+        "nor": "TRST2614523D",
+        "nature": "DECRET",
+        "textDate": "2026-12-21",
+        "archiveUrl": "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261222-012835.tar.gz",
+        "sourceSummary": "Publics concernés : employeurs et groupements d'employeurs, entreprises de portage salarial, salariés. Objet : les articles 1 et 2 du décret modifient les conditions de délivrance du document relatif aux droits du salarié à l'assurance chômage."
+      }
+    },
+    {
+      "id": "e23690ba7f87da2a",
+      "date": "2026-12-22",
+      "firstSeenDate": "2026-12-22",
+      "sourceName": "DILA JORFSIMPLE",
+      "sourceType": "archive",
+      "category": "regle",
+      "title": "Décret n° 2026-1215 du 21 décembre 2026 portant simplification et suppression de diverses formalités prévues par le code du travail",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309139",
+      "publishedAt": "2026-12-22",
+      "summary": "Publics concernés : employeur, groupements d'employeurs et salariés. Objet : les articles 1 à 3 du décret tirent les conséquences de la modification de la dénomination de l'attestation d'emploi, qui devient le document d'assurance chômage, en procédant au toilettage du code du travail, du code de la sécurité sociale ainsi que du code rural et de la pêche...",
+      "application": {
+        "date": null,
+        "label": "Publié le 22 décembre 2026. Date d'entrée en vigueur à vérifier dans le texte.",
+        "basis": "Publication au Journal officiel."
+      },
+      "watch": "Vérifier le champ d'application, les textes modifiés et les mesures transitoires avant mise en place.",
+      "themes": [
+        "Formation",
+        "Emploi",
+        "Sécurité sociale"
+      ],
+      "impact": "high",
+      "priority": 68,
+      "priorityRank": "p1",
+      "priorityLabel": "Priorité 1",
+      "priorityReason": "Texte applicable ou changement normatif à traiter en premier. Preuve juridique : Preuve juridique primaire : décision de la chambre sociale de la Cour de cassation.",
+      "legalRelevance": {
+        "included": true,
+        "score": 10,
+        "level": "primary",
+        "reasons": [
+          "Preuve juridique primaire : décision de la chambre sociale de la Cour de cassation."
+        ],
+        "excludedBy": null,
+        "version": "legal-relevance-v2"
+      },
+      "extra": {
+        "id": "JORFTEXT000055309139",
+        "nor": "TRST2619791D",
+        "nature": "DECRET",
+        "textDate": "2026-12-21",
+        "archiveUrl": "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261222-012835.tar.gz",
+        "sourceSummary": "Publics concernés : employeur, groupements d'employeurs et salariés. Objet : les articles 1 à 3 du décret tirent les conséquences de la modification de la dénomination de l'attestation d'emploi, qui devient le document d'assurance chômage, en procédant au toilettage du code du travail, du code de la sécurité sociale ainsi que du code rural et de la pêche..."
+      }
+    }
+  ]
+}
