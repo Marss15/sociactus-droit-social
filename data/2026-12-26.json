@@ -1,0 +1,123 @@
+{
+  "generatedAt": "2026-12-26T14:50:26.196Z",
+  "date": "2026-12-26",
+  "stats": {
+    "total": 1,
+    "regles": 1,
+    "jurisprudence": 0,
+    "projets": 0,
+    "actualites": 0,
+    "presse": 0,
+    "priorite1": 1,
+    "priorite2": 0,
+    "priorite3": 0
+  },
+  "sources": [
+    {
+      "name": "Vie-publique - lois",
+      "status": "flux RSS ouvert",
+      "url": "https://www.vie-publique.fr/lois-feeds.xml"
+    },
+    {
+      "name": "Éditions Tissot - droit du travail",
+      "status": "flux Atom presse spécialisée",
+      "url": "https://www.editions-tissot.fr/actualite/feeds/droit-du-travail/last_news.atom"
+    },
+    {
+      "name": "Le Monde - économie",
+      "status": "flux RSS presse",
+      "url": "https://www.lemonde.fr/economie/rss_full.xml"
+    },
+    {
+      "name": "Le Parisien - économie",
+      "status": "flux RSS presse",
+      "url": "https://feeds.leparisien.fr/leparisien/rss/economie"
+    },
+    {
+      "name": "Le Figaro - économie",
+      "status": "flux RSS presse",
+      "url": "https://www.lefigaro.fr/rss/figaro_economie.xml"
+    },
+    {
+      "name": "Le Figaro - social",
+      "status": "flux RSS presse",
+      "url": "https://www.lefigaro.fr/rss/figaro_social.xml"
+    },
+    {
+      "name": "franceinfo - emploi",
+      "status": "flux RSS presse",
+      "url": "https://www.francetvinfo.fr/economie/emploi.rss"
+    },
+    {
+      "name": "DILA JORFSIMPLE",
+      "status": "archive ouverte sans clé",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/"
+    },
+    {
+      "name": "Code du travail numérique - actualités",
+      "status": "actualités officielles",
+      "url": "https://code.travail.gouv.fr/actualite"
+    }
+  ],
+  "research": {
+    "mcp": "data.gouv.fr fournit un serveur MCP officiel pour explorer datasets et API, mais le site utilise les flux et archives HTTP pour rester statique et gratuit.",
+    "optionalApis": [
+      "API Légifrance via PISTE : gratuite après inscription, utile pour recherche fine dans JORF/LEGI/KALI.",
+      "API Judilibre via PISTE : gratuite après inscription, utile pour recherche plein texte dans les décisions de justice."
+    ],
+    "dailyMode": {
+      "strict": true,
+      "date": "2026-12-26",
+      "collected": 3,
+      "rejectedByDate": 2
+    },
+    "errors": []
+  },
+  "entries": [
+    {
+      "id": "356f6ad607aa691f",
+      "date": "2026-12-26",
+      "firstSeenDate": "2026-12-26",
+      "sourceName": "DILA JORFSIMPLE",
+      "sourceType": "archive",
+      "category": "regle",
+      "title": "Décret n° 2026-1250 du 22 décembre 2026 relatif aux motifs légitimes justifiant l'absence du titulaire du compte personnel de formation aux évaluations et épreuves d'examen mentionnées au troisième alinéa du I de l'article L. 6323-6 du code du travail",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345909",
+      "publishedAt": "2026-12-26",
+      "summary": "Publics concernés : titulaires du compte personnel de formation, Caisse des dépôts et consignations. Objet : le décret défini les conditions dans lesquelles la Caisse des dépôts et consignations apprécie les motifs légitimes d'absence des titulaires de compte personnel de formation aux sessions d'examen en vue de la délivrance d'une certification auxquelles...",
+      "application": {
+        "date": null,
+        "label": "Publié le 26 décembre 2026. Date d'entrée en vigueur à vérifier dans le texte.",
+        "basis": "Publication au Journal officiel."
+      },
+      "watch": "Vérifier le champ d'application, les textes modifiés et les mesures transitoires avant mise en place.",
+      "themes": [
+        "Formation",
+        "Emploi"
+      ],
+      "impact": "high",
+      "priority": 68,
+      "priorityRank": "p1",
+      "priorityLabel": "Priorité 1",
+      "priorityReason": "Texte applicable ou changement normatif à traiter en premier. Preuve juridique : Preuve juridique primaire : décision de la chambre sociale de la Cour de cassation.",
+      "legalRelevance": {
+        "included": true,
+        "score": 10,
+        "level": "primary",
+        "reasons": [
+          "Preuve juridique primaire : décision de la chambre sociale de la Cour de cassation."
+        ],
+        "excludedBy": null,
+        "version": "legal-relevance-v2"
+      },
+      "extra": {
+        "id": "JORFTEXT000055345909",
+        "nor": "TRSD2627978D",
+        "nature": "DECRET",
+        "textDate": "2026-12-22",
+        "archiveUrl": "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261226-022943.tar.gz",
+        "sourceSummary": "Publics concernés : titulaires du compte personnel de formation, Caisse des dépôts et consignations. Objet : le décret défini les conditions dans lesquelles la Caisse des dépôts et consignations apprécie les motifs légitimes d'absence des titulaires de compte personnel de formation aux sessions d'examen en vue de la délivrance d'une certification auxquelles..."
+      }
+    }
+  ]
+}
