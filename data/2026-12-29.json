@@ -1,0 +1,124 @@
+{
+  "generatedAt": "2026-12-29T16:26:15.496Z",
+  "date": "2026-12-29",
+  "stats": {
+    "total": 1,
+    "regles": 1,
+    "jurisprudence": 0,
+    "projets": 0,
+    "actualites": 0,
+    "presse": 0,
+    "priorite1": 1,
+    "priorite2": 0,
+    "priorite3": 0
+  },
+  "sources": [
+    {
+      "name": "Vie-publique - lois",
+      "status": "flux RSS ouvert",
+      "url": "https://www.vie-publique.fr/lois-feeds.xml"
+    },
+    {
+      "name": "Éditions Tissot - droit du travail",
+      "status": "flux Atom presse spécialisée",
+      "url": "https://www.editions-tissot.fr/actualite/feeds/droit-du-travail/last_news.atom"
+    },
+    {
+      "name": "Le Monde - économie",
+      "status": "flux RSS presse",
+      "url": "https://www.lemonde.fr/economie/rss_full.xml"
+    },
+    {
+      "name": "Le Parisien - économie",
+      "status": "flux RSS presse",
+      "url": "https://feeds.leparisien.fr/leparisien/rss/economie"
+    },
+    {
+      "name": "Le Figaro - économie",
+      "status": "flux RSS presse",
+      "url": "https://www.lefigaro.fr/rss/figaro_economie.xml"
+    },
+    {
+      "name": "Le Figaro - social",
+      "status": "flux RSS presse",
+      "url": "https://www.lefigaro.fr/rss/figaro_social.xml"
+    },
+    {
+      "name": "franceinfo - emploi",
+      "status": "flux RSS presse",
+      "url": "https://www.francetvinfo.fr/economie/emploi.rss"
+    },
+    {
+      "name": "DILA JORFSIMPLE",
+      "status": "archive ouverte sans clé",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/"
+    },
+    {
+      "name": "Code du travail numérique - actualités",
+      "status": "actualités officielles",
+      "url": "https://code.travail.gouv.fr/actualite"
+    }
+  ],
+  "research": {
+    "mcp": "data.gouv.fr fournit un serveur MCP officiel pour explorer datasets et API, mais le site utilise les flux et archives HTTP pour rester statique et gratuit.",
+    "optionalApis": [
+      "API Légifrance via PISTE : gratuite après inscription, utile pour recherche fine dans JORF/LEGI/KALI.",
+      "API Judilibre via PISTE : gratuite après inscription, utile pour recherche plein texte dans les décisions de justice."
+    ],
+    "dailyMode": {
+      "strict": true,
+      "date": "2026-12-29",
+      "collected": 3,
+      "rejectedByDate": 2
+    },
+    "errors": []
+  },
+  "entries": [
+    {
+      "id": "b10e92a98da07dfb",
+      "date": "2026-12-29",
+      "firstSeenDate": "2026-12-29",
+      "sourceName": "DILA JORFSIMPLE",
+      "sourceType": "archive",
+      "category": "regle",
+      "title": "Décret n° 2026-1275 du 26 décembre 2026 fixant les catégories d'entreprises de l'économie sociale et solidaire présumées satisfaire aux conditions énoncées au 1° et 2° du I de l'article L. 3332-17-1 du code du travail",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364516",
+      "publishedAt": "2026-12-29",
+      "summary": "Publics concernés : structures souhaitant solliciter l'agrément Entreprise Solidaire d'Utilité Sociale (ESUS). Objet : l'agrément Entreprise Solidaire d'Utilité Sociale (ESUS) propose une procédure d'agrément simplifiée pour certaines structures « présumées solidaires ».",
+      "application": {
+        "date": null,
+        "label": "Publié le 29 décembre 2026. Date d'entrée en vigueur à vérifier dans le texte.",
+        "basis": "Publication au Journal officiel."
+      },
+      "watch": "Vérifier le champ d'application, les textes modifiés et les mesures transitoires avant mise en place.",
+      "themes": [
+        "Droit social"
+      ],
+      "impact": "high",
+      "priority": 68,
+      "priorityRank": "p1",
+      "priorityLabel": "Priorité 1",
+      "priorityReason": "Texte applicable ou changement normatif à traiter en premier. Preuve juridique : Preuve juridique : droit ou code du travail. Preuve juridique : relation de travail (salarié, employeur ou contrat de travail).",
+      "legalRelevance": {
+        "included": true,
+        "score": 8,
+        "level": "strong",
+        "reasons": [
+          "Preuve juridique : droit ou code du travail.",
+          "Preuve juridique : relation de travail (salarié, employeur ou contrat de travail).",
+          "Contexte complémentaire : contexte professionnel général."
+        ],
+        "excludedBy": null,
+        "version": "legal-relevance-v2"
+      },
+      "extra": {
+        "id": "JORFTEXT000055364516",
+        "nor": "PMET2632699D",
+        "nature": "DECRET",
+        "textDate": "2026-12-26",
+        "archiveUrl": "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261229-010411.tar.gz",
+        "sourceSummary": "Publics concernés : structures souhaitant solliciter l'agrément Entreprise Solidaire d'Utilité Sociale (ESUS). Objet : l'agrément Entreprise Solidaire d'Utilité Sociale (ESUS) propose une procédure d'agrément simplifiée pour certaines structures « présumées solidaires »."
+      }
+    }
+  ]
+}
