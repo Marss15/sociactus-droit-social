@@ -1,0 +1,269 @@
+{
+  "generatedAt": "2026-12-31T16:17:23.859Z",
+  "date": "2026-12-31",
+  "stats": {
+    "total": 4,
+    "regles": 4,
+    "jurisprudence": 0,
+    "projets": 0,
+    "actualites": 0,
+    "presse": 0,
+    "priorite1": 4,
+    "priorite2": 0,
+    "priorite3": 0
+  },
+  "sources": [
+    {
+      "name": "Vie-publique - lois",
+      "status": "flux RSS ouvert",
+      "url": "https://www.vie-publique.fr/lois-feeds.xml"
+    },
+    {
+      "name": "Éditions Tissot - droit du travail",
+      "status": "flux Atom presse spécialisée",
+      "url": "https://www.editions-tissot.fr/actualite/feeds/droit-du-travail/last_news.atom"
+    },
+    {
+      "name": "Le Monde - économie",
+      "status": "flux RSS presse",
+      "url": "https://www.lemonde.fr/economie/rss_full.xml"
+    },
+    {
+      "name": "Le Parisien - économie",
+      "status": "flux RSS presse",
+      "url": "https://feeds.leparisien.fr/leparisien/rss/economie"
+    },
+    {
+      "name": "Le Figaro - économie",
+      "status": "flux RSS presse",
+      "url": "https://www.lefigaro.fr/rss/figaro_economie.xml"
+    },
+    {
+      "name": "Le Figaro - social",
+      "status": "flux RSS presse",
+      "url": "https://www.lefigaro.fr/rss/figaro_social.xml"
+    },
+    {
+      "name": "franceinfo - emploi",
+      "status": "flux RSS presse",
+      "url": "https://www.francetvinfo.fr/economie/emploi.rss"
+    },
+    {
+      "name": "DILA JORFSIMPLE",
+      "status": "archive ouverte sans clé",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/"
+    },
+    {
+      "name": "Code du travail numérique - actualités",
+      "status": "actualités officielles",
+      "url": "https://code.travail.gouv.fr/actualite"
+    }
+  ],
+  "research": {
+    "mcp": "data.gouv.fr fournit un serveur MCP officiel pour explorer datasets et API, mais le site utilise les flux et archives HTTP pour rester statique et gratuit.",
+    "optionalApis": [
+      "API Légifrance via PISTE : gratuite après inscription, utile pour recherche fine dans JORF/LEGI/KALI.",
+      "API Judilibre via PISTE : gratuite après inscription, utile pour recherche plein texte dans les décisions de justice."
+    ],
+    "dailyMode": {
+      "strict": true,
+      "date": "2026-12-31",
+      "collected": 6,
+      "rejectedByDate": 2
+    },
+    "errors": []
+  },
+  "entries": [
+    {
+      "id": "e9d9c5be1d68d47f",
+      "date": "2026-12-31",
+      "firstSeenDate": "2026-12-31",
+      "sourceName": "DILA JORFSIMPLE",
+      "sourceType": "archive",
+      "category": "regle",
+      "title": "Décret n° 2026-1334 du 28 décembre 2026 modifiant le décret n° 2022-377 du 17 mars 2022 portant création du traitement automatisé de données à caractère personnel dénommé « Service dématérialisé de l'apprentissage dans le secteur privé et le secteur public industriel et commercial »",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401075",
+      "publishedAt": "2026-12-31",
+      "summary": "Publics concernés : administrations publiques, apprentis, représentants légaux des apprentis, maîtres d'apprentissage, employeurs, centres de formation d'apprentis, tuteurs, opérateurs de compétences.",
+      "application": {
+        "date": null,
+        "label": "Publié le 31 décembre 2026. Date d'entrée en vigueur à vérifier dans le texte.",
+        "basis": "Publication au Journal officiel."
+      },
+      "watch": "Vérifier le champ d'application, les textes modifiés et les mesures transitoires avant mise en place.",
+      "themes": [
+        "Contrat",
+        "Paie",
+        "Formation",
+        "Emploi",
+        "Sécurité sociale"
+      ],
+      "impact": "high",
+      "priority": 68,
+      "priorityRank": "p1",
+      "priorityLabel": "Priorité 1",
+      "priorityReason": "Texte applicable ou changement normatif à traiter en premier. Preuve juridique : Preuve juridique primaire : décision de la chambre sociale de la Cour de cassation.",
+      "legalRelevance": {
+        "included": true,
+        "score": 10,
+        "level": "primary",
+        "reasons": [
+          "Preuve juridique primaire : décision de la chambre sociale de la Cour de cassation."
+        ],
+        "excludedBy": null,
+        "version": "legal-relevance-v2"
+      },
+      "extra": {
+        "id": "JORFTEXT000055401075",
+        "nor": "TRSD2632670D",
+        "nature": "DECRET",
+        "textDate": "2026-12-28",
+        "archiveUrl": "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261231-051558.tar.gz",
+        "sourceSummary": "Publics concernés : administrations publiques, apprentis, représentants légaux des apprentis, maîtres d'apprentissage, employeurs, centres de formation d'apprentis, tuteurs, opérateurs de compétences."
+      }
+    },
+    {
+      "id": "f61fb5fde29a66c6",
+      "date": "2026-12-31",
+      "firstSeenDate": "2026-12-31",
+      "sourceName": "DILA JORFSIMPLE",
+      "sourceType": "archive",
+      "category": "regle",
+      "title": "Décret n° 2026-1335 du 29 décembre 2026 relatif à la simplification des procédures administratives applicables à la rupture ou au transfert du contrat de travail des salariés protégés",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401107",
+      "publishedAt": "2026-12-31",
+      "summary": "Publics concernés : entreprises, représentants du personnel, organisations syndicales. Objet : le décret simplifie les modalités de l'enquête contradictoire menée par l'inspecteur du travail en matière de rupture ou de transfert du contrat de travail des salariés protégés.",
+      "application": {
+        "date": null,
+        "label": "Publié le 31 décembre 2026. Date d'entrée en vigueur à vérifier dans le texte.",
+        "basis": "Publication au Journal officiel."
+      },
+      "watch": "Vérifier le champ d'application, les textes modifiés et les mesures transitoires avant mise en place.",
+      "themes": [
+        "Contrat",
+        "Dialogue social",
+        "Formation",
+        "Emploi"
+      ],
+      "impact": "high",
+      "priority": 68,
+      "priorityRank": "p1",
+      "priorityLabel": "Priorité 1",
+      "priorityReason": "Texte applicable ou changement normatif à traiter en premier. Preuve juridique : Preuve juridique primaire : décision de la chambre sociale de la Cour de cassation.",
+      "legalRelevance": {
+        "included": true,
+        "score": 10,
+        "level": "primary",
+        "reasons": [
+          "Preuve juridique primaire : décision de la chambre sociale de la Cour de cassation."
+        ],
+        "excludedBy": null,
+        "version": "legal-relevance-v2"
+      },
+      "extra": {
+        "id": "JORFTEXT000055401107",
+        "nor": "TRST2617191D",
+        "nature": "DECRET",
+        "textDate": "2026-12-29",
+        "archiveUrl": "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261231-051558.tar.gz",
+        "sourceSummary": "Publics concernés : entreprises, représentants du personnel, organisations syndicales. Objet : le décret simplifie les modalités de l'enquête contradictoire menée par l'inspecteur du travail en matière de rupture ou de transfert du contrat de travail des salariés protégés."
+      }
+    },
+    {
+      "id": "5fadfbde170206f4",
+      "date": "2026-12-31",
+      "firstSeenDate": "2026-12-31",
+      "sourceName": "DILA JORFSIMPLE",
+      "sourceType": "archive",
+      "category": "regle",
+      "title": "Décret n° 2026-1336 du 29 décembre 2026 pris pour l'application de l'article L. 1251-50 du code du travail et relatif au montant minimum de la garantie financière des entreprises de travail temporaire",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401119",
+      "publishedAt": "2026-12-31",
+      "summary": "Publics concernés : entreprises de travail temporaire. Objet : le texte revalorise, pour l'année 2027, le montant minimum de garantie financière obligatoire des entreprises de travail temporaire.",
+      "application": {
+        "date": null,
+        "label": "Publié le 31 décembre 2026. Date d'entrée en vigueur à vérifier dans le texte.",
+        "basis": "Publication au Journal officiel."
+      },
+      "watch": "Vérifier le champ d'application, les textes modifiés et les mesures transitoires avant mise en place.",
+      "themes": [
+        "Paie"
+      ],
+      "impact": "high",
+      "priority": 68,
+      "priorityRank": "p1",
+      "priorityLabel": "Priorité 1",
+      "priorityReason": "Texte applicable ou changement normatif à traiter en premier. Preuve juridique : Preuve juridique : droit ou code du travail. Preuve juridique : relation de travail (salarié, employeur ou contrat de travail).",
+      "legalRelevance": {
+        "included": true,
+        "score": 11,
+        "level": "strong",
+        "reasons": [
+          "Preuve juridique : droit ou code du travail.",
+          "Preuve juridique : relation de travail (salarié, employeur ou contrat de travail).",
+          "Preuve juridique : rémunération, paie ou salaire minimum."
+        ],
+        "excludedBy": null,
+        "version": "legal-relevance-v2"
+      },
+      "extra": {
+        "id": "JORFTEXT000055401119",
+        "nor": "TRST2634646D",
+        "nature": "DECRET",
+        "textDate": "2026-12-29",
+        "archiveUrl": "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261231-051558.tar.gz",
+        "sourceSummary": "Publics concernés : entreprises de travail temporaire. Objet : le texte revalorise, pour l'année 2027, le montant minimum de garantie financière obligatoire des entreprises de travail temporaire."
+      }
+    },
+    {
+      "id": "43552b35ddea0799",
+      "date": "2026-12-31",
+      "firstSeenDate": "2026-12-31",
+      "sourceName": "DILA JORFSIMPLE",
+      "sourceType": "archive",
+      "category": "regle",
+      "title": "Décret n° 2026-1364 du 30 décembre 2026 relatif aux taux des cotisations d'assurance maladie et d'accidents du travail et de maladies professionnelles et aux modalités de calcul de la réduction générale dégressive unique de cotisations patronales",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402421",
+      "publishedAt": "2026-12-31",
+      "summary": "Publics concernés : employeurs, organismes de sécurité sociale. Objet : le décret abaisse le taux de la cotisation patronale d'assurance maladie, maternité, invalidité et décès du régime général et des régimes spéciaux dont les employeurs acquittent la cotisation d'accidents du travail et de maladies professionnelles du régime général, en contrepartie du...",
+      "application": {
+        "date": null,
+        "label": "Publié le 31 décembre 2026. Date d'entrée en vigueur à vérifier dans le texte.",
+        "basis": "Publication au Journal officiel."
+      },
+      "watch": "Vérifier le champ d'application, les textes modifiés et les mesures transitoires avant mise en place.",
+      "themes": [
+        "Paie",
+        "Emploi",
+        "Sécurité sociale"
+      ],
+      "impact": "high",
+      "priority": 68,
+      "priorityRank": "p1",
+      "priorityLabel": "Priorité 1",
+      "priorityReason": "Texte applicable ou changement normatif à traiter en premier. Preuve juridique : Preuve juridique : droit ou code du travail. Preuve juridique : relation de travail (salarié, employeur ou contrat de travail).",
+      "legalRelevance": {
+        "included": true,
+        "score": 17,
+        "level": "strong",
+        "reasons": [
+          "Preuve juridique : droit ou code du travail.",
+          "Preuve juridique : relation de travail (salarié, employeur ou contrat de travail).",
+          "Preuve juridique : rémunération, paie ou salaire minimum.",
+          "Preuve juridique : assurance chômage, indemnisation ou contentieux du travail.",
+          "Contexte complémentaire : emploi, fonction publique ou agent public, retraite, protection sociale générale, contexte professionnel général, chômage non qualifié."
+        ],
+        "excludedBy": null,
+        "version": "legal-relevance-v2"
+      },
+      "extra": {
+        "id": "JORFTEXT000055402421",
+        "nor": "CPPS2634306D",
+        "nature": "DECRET",
+        "textDate": "2026-12-30",
+        "archiveUrl": "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261231-051558.tar.gz",
+        "sourceSummary": "Publics concernés : employeurs, organismes de sécurité sociale. Objet : le décret abaisse le taux de la cotisation patronale d'assurance maladie, maternité, invalidité et décès du régime général et des régimes spéciaux dont les employeurs acquittent la cotisation d'accidents du travail et de maladies professionnelles du régime général, en contrepartie du..."
+      }
+    }
+  ]
+}
